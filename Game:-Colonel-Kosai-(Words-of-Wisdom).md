@@ -10,3 +10,4 @@ Directions:
 7. The person after whoever ended the last saying then begins the next saying.
 8. Continue until you feel filled up on wisdom for the night.
 
+Note: Colonel Kosai doesn't always make sense. He works in mysterious ways. Trust the mystery.
