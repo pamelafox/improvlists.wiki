@@ -8,5 +8,7 @@ Directions:
 5. The trainers use their "Ding"s wisely to guide the dolphin to the target. Hopefully the dolphin eventually finds the target, and everyone exclaims in joy! 
 
 Notes:
+
 You could add a time limit to each training round. That would be helpful in a group of people that may be more intimidated by being on stage for a long period of time, as it can be a bit disheartening to be a dolphin that can't find its target.
+
 Make sure to specify that the dolphin can use the objects in the environment, as improv'ers are used to ignoring the real objects in the environment.
