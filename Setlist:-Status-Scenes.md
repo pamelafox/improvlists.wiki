@@ -5,4 +5,4 @@
 * [The Roommate Interview](https://github.com/pamelafox/improvlists/wiki/Game:-The-Roommate-Interview)
 * [Colonel Kosai](https://github.com/pamelafox/improvlists/wiki/Game:-Colonel-Kosai-(Words-of-Wisdom))
 
-Source: Improv Club, March 26th.
+Source: Improv Club, March 23rd.
