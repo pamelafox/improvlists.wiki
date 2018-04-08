@@ -1,3 +1,4 @@
+* [The Shake-Off](https://github.com/pamelafox/improvlists/wiki/Game:-The-Shake-Off)
 * [Oi, Oi, Oi, Steady!](https://github.com/pamelafox/improvlists/wiki/Game:-Oi,-Oi,-Oi,-Steady!)
 * [The Baby and The Fool](https://github.com/pamelafox/improvlists/wiki/Game:-The-Baby-and-The-Fool)
 * [Mister Whiskers](https://github.com/pamelafox/improvlists/wiki/Game:-Mister-Whiskers)
