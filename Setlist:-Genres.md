@@ -6,6 +6,7 @@
 * [Cops & Robbers](https://github.com/pamelafox/improvlists/wiki/Game:-Cops-&-Robbers-(James-Bond-&-Villain)-(Chase-Scene))
 * [Freeze Tag Scenes](https://github.com/pamelafox/improvlists/wiki/Game:-Freeze-Tag-Scenes)
 * [Scene in 2 Genres](https://github.com/pamelafox/improvlists/wiki/Game:-Scene-in-2-Genres)
+* [Colonel Kosai](https://github.com/pamelafox/improvlists/wiki/Game:-Colonel-Kosai-(Words-of-Wisdom))
 
 Note: It'd be fun to first do Freeze Tag Scenes, then Scene in 2 Genres, then Freeze Tag Scenes with the Genres variant.
 
