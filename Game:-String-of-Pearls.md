@@ -10,3 +10,8 @@ Directions:
 Notes:
 People will often want to run up and immediately say their line, but its important to always start from the beginning. One person can stay out of the game and act as Director, if it helps.
 You can start off with picking a genre, like Wild Wild West or Space Opera - that can be fun and help to focus the story.
+
+Variant:
+After you come up with a story, all the players can then act it out and attempt to hit every line.
+
+#StoryTelling
