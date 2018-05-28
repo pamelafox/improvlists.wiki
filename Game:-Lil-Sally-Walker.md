@@ -11,12 +11,12 @@ Directions:
 
 Full song:
 
-Little Sally* Walker,
-walking down the street
-Didn't know what to do,
-so she stopped in front of me
-and said,
-'Hey now, do that thing, do that thing, do that thing'
-'Hey now, do that thing, do that thing, and stop!'
+* Little Sally* Walker,
+* walking down the street
+* Didn't know what to do,
+* so she stopped in front of me
+* and said,
+* 'Hey now, do that thing, do that thing, do that thing'
+* 'Hey now, do that thing, do that thing, and stop!'
 
 #Dancing #Singing
