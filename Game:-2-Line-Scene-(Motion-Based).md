@@ -12,4 +12,6 @@ Directions:
 Variants:
 You can also extend this to 3 lines. Sometimes that happens anyways! :) 
 
+Alternate name: "Justify A Motion"
+
 #Scenes
