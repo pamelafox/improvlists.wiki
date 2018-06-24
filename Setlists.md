@@ -1,16 +1,22 @@
-** Themes: **
+**Themes:**
 * [Counting Scenes](https://github.com/pamelafox/improvlists/wiki/Setlist:-Counting-Scenes)
 * [Genres](https://github.com/pamelafox/improvlists/wiki/Setlist:-Genres)
 * [Collaboration](https://github.com/pamelafox/improvlists/wiki/Setlist:-Collaboration)
 * [Musical Improv](https://github.com/pamelafox/improvlists/wiki/Setlist:-Musical-Improv)
 
-** Series: Scene Games ** 
+***
+
+**Series: Scene Games**
+
 Inspired by Berkeley Rep class with Kasey. The first two setlists are not yet digitized. 
 * 3/9: https://github.com/pamelafox/improvlists/wiki/Setlist:-Story-Scenes
 * 3/16: https://github.com/pamelafox/improvlists/wiki/Setlist:-Status-Scenes
 * 3/24: https://github.com/pamelafox/improvlists/wiki/Setlist:-Intuition-Training
 
-** Series: Stories, Secrets, and Movies **
+***
+
+**Series: Stories, Secrets, and Movies**
+
 Inspired by Berkeley Rep class with Bobby August.
 * 4/13: https://github.com/pamelafox/improvlists/wiki/Setlist:-Story-Telling-&-Revealing
 * 4/27: https://github.com/pamelafox/improvlists/wiki/Setlist:-Stories,-Puns,-&-Movies
