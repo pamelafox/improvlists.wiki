@@ -8,4 +8,4 @@
 * [We are... Suddenly!](https://github.com/pamelafox/improvlists/wiki/Game:-We-are...-Suddenly!)
 * [Colonel Kosai](https://github.com/pamelafox/improvlists/wiki/Game:-Colonel-Kosai-(Words-of-Wisdom))
 
-Source: Improv Club, March 19th.
+Source: Improv Club, March 9th.
