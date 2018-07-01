@@ -10,4 +10,7 @@ Directions:
 
 Note: The players can ask the audience for a one-word suggestion to inspire their scene, or they can make it up entirely on their own. The latter is faster and a bit better practice in scene generation.
 
+Variant: After a few rounds of dialogue, you can start to add restrictions. The first restriction is that they can only use 2 words each. The next restriction is that they can only use gibberish. The final restriction is that they can't use any words (and must simply alternate capturing the audience's focus).
+
+
 #Scenes #Dialogue #GroupScenes
