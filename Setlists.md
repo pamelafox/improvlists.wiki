@@ -27,4 +27,5 @@ Inspired by Berkeley Rep class with Bobby August.
 * [Word Games](https://github.com/pamelafox/improvlists/wiki/Setlist:-Word-Games)
 * [Names, Feelings, and Scenes](https://github.com/pamelafox/improvlists/wiki/Setlist:-Names,-Feelings,-and-Scenes)
 * [Groups and Movies](https://github.com/pamelafox/improvlists/wiki/Setlist:-Groups-and-Movies)
+* [Scene Techniques](https://github.com/pamelafox/improvlists/wiki/Setlist:-Scene-Techniques)
 
