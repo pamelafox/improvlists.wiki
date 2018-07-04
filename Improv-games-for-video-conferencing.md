@@ -3,20 +3,20 @@ This is a collection of games that may work in a video conference setting. They'
 Poetry/Rhyme:
 * [Setup and Payoff](https://github.com/pamelafox/improvlists/wiki/Game:-Setup-and-Payoff)
 * [Beastie Boys Rap](https://github.com/pamelafox/improvlists/wiki/Game:-Beastie-Boys-Rap)
-* [I'm digging a hole!]()
+* [I'm digging a hole!](https://github.com/pamelafox/improvlists/wiki/Game:-I'm-Digging-a-Hole!) (Might be too physical?)
 
 Storytelling:
-* [Group Story Spine](https://github.com/pamelafox/improvlists/wiki/Game:-Group-Story-Spine)
-* [Word-at-a-time Story]()
-* [Sentence-at-a-time Story]()
+* [Group Story Spine](https://github.com/pamelafox/improvlists/wiki/Game:-Group-Story-Spine) (Screencast the spine)
+* [Word-at-a-time Story]
+* [Sentence-at-a-time Story]
 
 Group Mind:
 * [Convergence](https://github.com/pamelafox/improvlists/wiki/Game:-Convergence)
 * [Number Counting](https://github.com/pamelafox/improvlists/wiki/Game:-Number-Counting-(The-Hardest-Game-in-the-World))
 
 Word-at-a-time:
-* [Tweet Generator]()
-* [3-Headed Expert]()
+* [Tweet Generator](https://github.com/pamelafox/improvlists/wiki/Game:-Tweet-Generator)
+* [3-Headed Expert](https://github.com/pamelafox/improvlists/wiki/Game:-3-Headed-Expert)
 * [Colonel Kosai](https://github.com/pamelafox/improvlists/wiki/Game:-Colonel-Kosai-(Words-of-Wisdom))
 
 Other Generative Verbal Games:
