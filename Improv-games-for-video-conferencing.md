@@ -8,7 +8,7 @@ Poetry/Rhyme:
 Storytelling:
 * [Group Story Spine](https://github.com/pamelafox/improvlists/wiki/Game:-Group-Story-Spine) (Screencast the spine)
 * [Word-at-a-time Story](https://github.com/pamelafox/improvlists/wiki/Game:-Word-at-a-time-Story)
-* [Sentence-at-a-time Story]
+* [Sentence-at-a-time Story](https://github.com/pamelafox/improvlists/wiki/Game:-Sentence-at-a-time-Story)
 
 Group Mind:
 * [Convergence](https://github.com/pamelafox/improvlists/wiki/Game:-Convergence)
