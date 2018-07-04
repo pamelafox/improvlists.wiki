@@ -6,6 +6,10 @@ These are setlists of improv games. You can use these to run improv clubs with f
 * [Collaboration](https://github.com/pamelafox/improvlists/wiki/Setlist:-Collaboration)
 * [Musical Improv](https://github.com/pamelafox/improvlists/wiki/Setlist:-Musical-Improv)
 
+**Settings:**
+* [Games for Video-Conferencing](https://github.com/pamelafox/improvlists/wiki/Improv-games-for-video-conferencing)
+
+
 ***
 
 **Series: Scene Games**
