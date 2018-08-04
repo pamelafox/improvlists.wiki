@@ -6,6 +6,7 @@ These are setlists of improv games. You can use these to run improv clubs with f
 * [Collaboration](https://github.com/pamelafox/improvlists/wiki/Setlist:-Collaboration)
 * [Musical Improv](https://github.com/pamelafox/improvlists/wiki/Setlist:-Musical-Improv)
 * [Storytelling](https://github.com/pamelafox/improvlists/wiki/Setlist:-Storytelling)
+* [Getting in Character](https://github.com/pamelafox/improvlists/wiki/Setlist:-Getting-in-Character)
 
 ***
 
