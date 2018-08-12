@@ -7,4 +7,4 @@
 * [Made Up Movie](https://github.com/pamelafox/improvlists/wiki/Game:-Made-Up-Movie)
 * [Colonel Kosai](https://github.com/pamelafox/improvlists/wiki/Game:-Colonel-Kosai-(Words-of-Wisdom))
 
-Source: East Bay Improv Club, July 27th 2018.
+Source: East Bay Improv Club, July 20th 2018.
