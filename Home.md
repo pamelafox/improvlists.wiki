@@ -42,5 +42,6 @@ Inspired by Berkeley Rep class with Bobby August.
 
 ** Others **
 
-* [July 27th: High Intensity Time](https://github.com/pamelafox/improvlists/wiki/Setlist:-July-27th)
+Not particularly thematic setlists:
+* [Focusing Scenes](https://github.com/pamelafox/improvlists/wiki/Setlist:-Focusing-Scenes)
 
