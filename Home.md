@@ -19,7 +19,8 @@ These are setlists of improv games. You can use these to run improv clubs with f
 
 **Series: Scene Games**
 
-Inspired by Berkeley Rep class with Kasey. The first two setlists are not yet digitized. 
+Inspired by Berkeley Rep class with Kasey.
+
 * [Failure, Impulse, Secrets](https://github.com/pamelafox/improvlists/wiki/Setlist:-Failure,-impulse,-and-secrets)
 * [Story Scenes](https://github.com/pamelafox/improvlists/wiki/Setlist:-Story-Scenes)
 * [Status Scenes](https://github.com/pamelafox/improvlists/wiki/Setlist:-Status-Scenes)
@@ -41,7 +42,7 @@ Inspired by Berkeley Rep class with Bobby August.
 * [Groups and Movies](https://github.com/pamelafox/improvlists/wiki/Setlist:-Groups-and-Movies)
 * [Scene Techniques](https://github.com/pamelafox/improvlists/wiki/Setlist:-Scene-Techniques)
 
-** Others **
+**Others**
 
 Not particularly thematic setlists:
 * [Focusing Scenes](https://github.com/pamelafox/improvlists/wiki/Setlist:-Focusing-Scenes)
