@@ -10,6 +10,6 @@ Directions:
 
 Variations:
 * If you want to make sure everyone is participating, you can line all the players up, and you always join the stage next if you're next in line.
-* You can play a more rapid-fire version of this in smaller groups, in groups of 4 or even 3. That's a bit more intense, so it's better for slightly more experienced players.
+* You can play a more rapid-fire version of this in smaller groups, in groups of 4, 3, or even 2! That's a bit more intense, so it's better for slightly more experienced players.
 
 #YesAnd
