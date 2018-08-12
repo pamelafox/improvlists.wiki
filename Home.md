@@ -20,6 +20,7 @@ These are setlists of improv games. You can use these to run improv clubs with f
 **Series: Scene Games**
 
 Inspired by Berkeley Rep class with Kasey. The first two setlists are not yet digitized. 
+* [Failure, Impulse, Secrets](https://github.com/pamelafox/improvlists/wiki/Setlist:-Failure,-impulse,-and-secrets)
 * [Story Scenes](https://github.com/pamelafox/improvlists/wiki/Setlist:-Story-Scenes)
 * [Status Scenes](https://github.com/pamelafox/improvlists/wiki/Setlist:-Status-Scenes)
 * [Intuition Training](https://github.com/pamelafox/improvlists/wiki/Setlist:-Intuition-Training)
