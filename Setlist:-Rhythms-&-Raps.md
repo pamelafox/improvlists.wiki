@@ -7,4 +7,4 @@
 1. [The Living Room](https://github.com/pamelafox/improvlists/wiki/Game:-The-Living-Room-(Idea-Generator))
 1. [Colonel Kosai](https://github.com/pamelafox/improvlists/wiki/Game:-Colonel-Kosai-(Words-of-Wisdom))
 
-Source: East Bay Improv Club, August 3rd.
+Source: East Bay Improv Club, July 27th.
