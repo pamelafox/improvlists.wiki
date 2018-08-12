@@ -40,3 +40,7 @@ Inspired by Berkeley Rep class with Bobby August.
 * [Groups and Movies](https://github.com/pamelafox/improvlists/wiki/Setlist:-Groups-and-Movies)
 * [Scene Techniques](https://github.com/pamelafox/improvlists/wiki/Setlist:-Scene-Techniques)
 
+** Others **
+
+* [July 27th: High Intensity Time](https://github.com/pamelafox/improvlists/wiki/Setlist:-July-27th)
+
