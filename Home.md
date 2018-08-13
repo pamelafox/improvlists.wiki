@@ -8,6 +8,7 @@ These are setlists of improv games. You can use these to run improv clubs with f
 * [Storytelling](https://github.com/pamelafox/improvlists/wiki/Setlist:-Storytelling)
 * [Getting in Character](https://github.com/pamelafox/improvlists/wiki/Setlist:-Getting-in-Character)
 * [Rhythms & Raps](https://github.com/pamelafox/improvlists/wiki/Setlist:-Rhythms-&-Raps)
+* [Trippy Stories](https://github.com/pamelafox/improvlists/wiki/Setlist:-Trippy-Stories)
 
 ***
 
