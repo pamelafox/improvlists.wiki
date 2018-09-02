@@ -6,5 +6,6 @@
 5. [You wanted to see me?](https://github.com/pamelafox/improvlists/wiki/Game:-You-wanted-to-see-me%3F)
 6. [Clover](https://github.com/pamelafox/improvlists/wiki/Game:-Clover-opening)
 7. Scenes!
+8. [Colonel Kosai](https://github.com/pamelafox/improvlists/wiki/Game:-Colonel-Kosai-(Words-of-Wisdom))
 
-Source: East Bay Improv Club, Aug 31st 2018.
+Source: East Bay Improv Club, Aug 14th 2018.
