@@ -8,4 +8,4 @@
 7. Scenes!
 8. [Colonel Kosai](https://github.com/pamelafox/improvlists/wiki/Game:-Colonel-Kosai-(Words-of-Wisdom))
 
-Source: East Bay Improv Club, Aug 14th 2018.
+Source: East Bay Improv Club, Aug 24th 2018.
